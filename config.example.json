@@ -1,0 +1,28 @@
+{
+  "_说明": "复制本文件为 config.json，填上你的 Simnow 账号。行情(md)只需 broker_id/user_id/password；appid/authcode 仅交易(trader)下单需要。front_addr 为 Simnow 测试前置，可能随官方调整。",
+
+  "account": {
+    "broker_id": "9999",
+    "user_id": "",
+    "password": "",
+    "appid": "",
+    "authcode": ""
+  },
+
+  "md": {
+    "front_addr": "tcp://182.254.243.31:40011"
+  },
+
+  "trader": {
+    "front_addr": "tcp://182.254.243.31:40001"
+  },
+
+  "instrument": "rb2610",
+
+  "strategy": {
+    "bar_minutes": 1,
+    "ma_fast": 5,
+    "ma_slow": 10,
+    "lots": 1
+  }
+}

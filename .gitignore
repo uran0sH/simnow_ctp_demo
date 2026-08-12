@@ -1,0 +1,18 @@
+# 构建产物
+build/
+
+# CTP 运行时流水文件（con/seq，每次运行自动生成，可随时删）
+flow/
+
+# 本地真实配置（含账号密码，勿提交；模板见 config.example.json）
+config.json
+
+# 编辑器/系统
+*.swp
+.vscode/
+.idea/
+.DS_Store
+
+# 工具生成
+.cache/
+.claude/
